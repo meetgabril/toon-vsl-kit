@@ -1,7 +1,7 @@
 {
-  "title": "ketchup-medicine",
+  "title": "grand-opening-story",
   "brand": "soliswell",
-  "recipe": "reel",
+  "recipe": "story",
   "family": "social",
   "goal": "grow",
   "offer": null,
@@ -23,7 +23,7 @@
       "from": "Script review",
       "to": "Waiting for voiceover",
       "version": 1,
-      "note": "Script approved; recording sheet delivered"
+      "note": "Script approved (Filipino audience); recording sheet delivered"
     }
   ]
 }
