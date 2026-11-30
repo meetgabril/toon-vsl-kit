@@ -1,0 +1,28 @@
+{
+  "ideas": [
+    {
+      "id": "vsl-meet-kimberly",
+      "goal": "sell",
+      "persona": "busy-pro",
+      "idea": "Meet Kimberly: why plans fail real weeks, and the five-minute plate that does not.",
+      "format": "sales-page-video",
+      "status": "in-progress"
+    },
+    {
+      "id": "rice-stays",
+      "goal": "grow",
+      "persona": "comfort-lover",
+      "idea": "The one food nobody told you to keep: rice stays, here is the plate.",
+      "format": "reel",
+      "status": "new"
+    },
+    {
+      "id": "three-pm",
+      "goal": "teach",
+      "persona": "busy-pro",
+      "idea": "The 3 p.m. slump plate: what to put next to the takeaway.",
+      "format": "carousel",
+      "status": "new"
+    }
+  ]
+}

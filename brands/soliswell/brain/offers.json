@@ -1,0 +1,59 @@
+{
+  "offers": [
+    {
+      "id": "plate-formula",
+      "name": "5-Minute Plate Formula",
+      "stage": "free",
+      "type": "visual guide + Notion template",
+      "promise": "Build a balanced meal in five minutes from foods you already eat, with simple visual cues.",
+      "price": 0,
+      "link": "https://soliswell.com/formula.html",
+      "dm_keyword": "PLATE",
+      "status": "active"
+    },
+    {
+      "id": "sunlit-kitchen-reset",
+      "name": "The Sunlit Kitchen Reset",
+      "stage": "low-ticket",
+      "type": "digital kit",
+      "promise": "21 mix-and-match recipes, a grocery shopping guide and a pantry checklist.",
+      "price": "$27 one-time",
+      "link": null,
+      "dm_keyword": "RESET",
+      "status": "active"
+    },
+    {
+      "id": "energy-architecture",
+      "name": "4-Week Energy & Meal Architecture",
+      "stage": "course",
+      "type": "guided program",
+      "promise": "Seasonal meal plans and short video modules on nutrition habits and reading food labels.",
+      "price": "$97 one-time",
+      "link": null,
+      "dm_keyword": "ENERGY",
+      "status": "active"
+    },
+    {
+      "id": "bespoke-plate",
+      "name": "Bespoke Plate Curation",
+      "stage": "high-ticket",
+      "type": "1:1 support",
+      "promise": "Personalised meal planning, fortnightly consultations and ongoing progress support, within the scope of general preventive nutrition.",
+      "price": "$350-450 per month",
+      "link": null,
+      "dm_keyword": "CALL",
+      "status": "active"
+    },
+    {
+      "id": "solis-table-club",
+      "name": "Solis Table Club",
+      "stage": "membership",
+      "type": "monthly membership",
+      "promise": "Curated meal plans, grocery lists and live Q&A with Kimberly.",
+      "price": "$29 per month",
+      "link": null,
+      "dm_keyword": "CLUB",
+      "status": "active"
+    }
+  ]
+}

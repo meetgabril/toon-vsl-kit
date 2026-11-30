@@ -1,0 +1,26 @@
+{
+  "risk_level": "medium",
+  "why": "Nutrition and wellness: no medical claims, no weight-loss promises, no diet-culture language. Soliswell is preventive nutrition education for generally healthy adults, not Medical Nutrition Therapy.",
+  "never": [
+    "lose weight fast",
+    "burn fat",
+    "detox or cleanse",
+    "cure, treat or reverse any condition",
+    "guaranteed results",
+    "diagnose",
+    "before and after body photos",
+    "good foods and bad foods",
+    "clean eating",
+    "cheat meal"
+  ],
+  "allowed": [
+    "Steadier energy as a goal, never a promise",
+    "Keeping familiar and cultural foods",
+    "Simple visual plate proportions",
+    "General preventive nutrition education",
+    "Referring medical conditions to a physician or Registered Dietitian"
+  ],
+  "numbers_rule": "Any number about a client's result must come from proof.json. There are none yet, so none are used.",
+  "ad_disclaimer": "General nutrition education for generally healthy adults. Not medical advice. Results vary.",
+  "fictional_note": "Kimberly is a cartoon version of the real founder, Kimberly Solis."
+}

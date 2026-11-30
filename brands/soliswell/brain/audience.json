@@ -1,0 +1,67 @@
+{
+  "personas": [
+    {
+      "id": "busy-pro",
+      "name": "The busy professional",
+      "who": "Works long days, eats irregularly, leans on takeaway.",
+      "pains": [
+        "3 p.m. energy slump",
+        "meals decided at the last minute",
+        "diet rules that collapse by Wednesday"
+      ],
+      "desires": [
+        "steady energy",
+        "fast plates from almost anything",
+        "no food guilt"
+      ],
+      "objections": [
+        "I have no time to meal prep",
+        "I have tried diets before"
+      ],
+      "phrases": [
+        "I'll start Monday",
+        "I just grab whatever is closest"
+      ]
+    },
+    {
+      "id": "comfort-lover",
+      "name": "The comfort-food lover",
+      "who": "Wants to eat better without giving up the foods of home.",
+      "pains": [
+        "feeling told to cut out rice, pasta or family recipes",
+        "guilt after every favourite meal"
+      ],
+      "desires": [
+        "keep their table",
+        "feel good about eating"
+      ],
+      "objections": [
+        "Healthy means bland",
+        "My food is not healthy"
+      ],
+      "phrases": [
+        "my mom's recipe",
+        "I can't give up rice"
+      ]
+    },
+    {
+      "id": "casual-athlete",
+      "name": "The recreational athlete",
+      "who": "Trains for the joy of it and wants balanced fuel without tracking every gram.",
+      "pains": [
+        "calorie apps that take over",
+        "not knowing what to eat on training days"
+      ],
+      "desires": [
+        "simple fuel",
+        "no obsessing"
+      ],
+      "objections": [
+        "Do I need macros?"
+      ],
+      "phrases": [
+        "is this enough protein?"
+      ]
+    }
+  ]
+}

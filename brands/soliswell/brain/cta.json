@@ -1,0 +1,53 @@
+{
+  "by_goal": {
+    "grow": [
+      {
+        "id": "send-trigger",
+        "type": "soft",
+        "text": "A line that makes them think of a friend stuck in diet burnout."
+      },
+      {
+        "id": "follow",
+        "type": "soft",
+        "text": "Follow for one easy plate a week."
+      }
+    ],
+    "teach": [
+      {
+        "id": "comment-plate",
+        "type": "comment-to-dm",
+        "keyword": "PLATE",
+        "offer": "plate-formula",
+        "text": "Comment PLATE and we'll send you the free 5-Minute Plate Formula."
+      },
+      {
+        "id": "save",
+        "type": "soft",
+        "text": "Save this for your next grocery run."
+      }
+    ],
+    "sell": [
+      {
+        "id": "free-plate-guide",
+        "type": "link",
+        "offer": "plate-formula",
+        "text": "Get the free 5-Minute Plate Guide at soliswell.com. Then, if you want company, book a discovery call."
+      },
+      {
+        "id": "book-call",
+        "type": "link",
+        "offer": "bespoke-plate",
+        "text": "Book a free discovery call with Kimberly."
+      }
+    ],
+    "community": [
+      {
+        "id": "join-club",
+        "type": "link",
+        "offer": "solis-table-club",
+        "text": "Join the Solis Table Club for weekly plans and live Q&A."
+      }
+    ]
+  },
+  "automation": "Comment-to-DM keywords (PLATE, RESET, ENERGY, CALL, CLUB) need the DM automation running on the Instagram account."
+}

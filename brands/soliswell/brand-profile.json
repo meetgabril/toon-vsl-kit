@@ -1,0 +1,87 @@
+{
+  "id": "soliswell",
+  "name": "Soliswell",
+  "description": "Online preventive nutrition and meal planning by Kimberly Solis, built on Comfort-First Biological Structure: keep the foods you love, add simple structure.",
+  "niche": "nutrition-education",
+  "audience": "Generally healthy adults (working professionals, comfort-food lovers, recreational athletes) who want balanced meals without strict diets or calorie tracking.",
+  "tone": "Warm, encouraging, practical. Gentle humour. Never preachy, never guilt, never diet-culture.",
+  "colors": {
+    "primary": "#3F5F45",
+    "primary_dark": "#27402C",
+    "accent": "#D9683F",
+    "highlight": "#F2A93B",
+    "paper": "#FAF5EC",
+    "paper_dark": "#F2E9DA",
+    "positive": "#5F8461",
+    "negative": "#A84220",
+    "secondary": "#E3ECE1",
+    "tertiary": "#C98B4B"
+  },
+  "fonts": {
+    "titles": "Bungee",
+    "labels": "Baloo 2",
+    "screens": "VT323"
+  },
+  "logo": null,
+  "signs": {
+    "studio": "SOLISWELL",
+    "poster": "EAT WELL",
+    "gym": "SOLISWELL"
+  },
+  "visual_style": {
+    "default": "standard",
+    "avoid": []
+  },
+  "audio": {
+    "music": [
+      "happy",
+      "think"
+    ],
+    "sonic_logo": null
+  },
+  "characters": {
+    "K": {
+      "name": "Kimberly",
+      "role": "hero",
+      "voice": "Warm, bright woman in her late 20s, calm and encouraging, a little playful, clear and unhurried",
+      "voice_id": null
+    },
+    "D": {
+      "name": "Dex",
+      "role": "narrator",
+      "voice": "Warm male narrator, light humour",
+      "voice_id": null
+    }
+  },
+  "hashtags": {
+    "brand": "#Soliswell",
+    "series": "#EatWellLiveBright",
+    "niche": [
+      "#BalancedPlate",
+      "#NutritionMadeSimple",
+      "#HealthyHabits",
+      "#RealFoodRealLife"
+    ]
+  },
+  "options": {
+    "subtitles": false,
+    "post_copy": true,
+    "hashtags": true,
+    "alt_text": true,
+    "mention": "none"
+  },
+  "presets": [],
+  "discord": {
+    "boost_level": 0
+  },
+  "weekly_mix": {
+    "grow": 3,
+    "teach": 2,
+    "sell": 1,
+    "community": 1
+  },
+  "archive": {
+    "google_drive_folder": "Buzztorm Studio/Soliswell"
+  },
+  "portfolio": null
+}

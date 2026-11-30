@@ -1,0 +1,29 @@
+{
+  "title": "ketchup-medicine",
+  "brand": "soliswell",
+  "recipe": "reel",
+  "family": "social",
+  "goal": "grow",
+  "offer": null,
+  "status": "Waiting for voiceover",
+  "version": 1,
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "parent": null,
+  "history": [
+    {
+      "date": "2026-11-30",
+      "from": "Brief",
+      "to": "Script review",
+      "version": 1,
+      "note": ""
+    },
+    {
+      "date": "2026-11-30",
+      "from": "Script review",
+      "to": "Waiting for voiceover",
+      "version": 1,
+      "note": "Script approved; recording sheet delivered"
+    }
+  ]
+}

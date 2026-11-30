@@ -1,0 +1,29 @@
+{
+  "title": "meet-kimberly-vsl",
+  "brand": "soliswell",
+  "recipe": "sales-page-video",
+  "family": "web",
+  "goal": "sell",
+  "offer": "plate-formula",
+  "status": "Waiting for voiceover",
+  "version": 1,
+  "created": "2026-11-30",
+  "updated": "2026-11-30",
+  "parent": null,
+  "history": [
+    {
+      "date": "2026-11-30",
+      "from": "Brief",
+      "to": "Script review",
+      "version": 1,
+      "note": "passed"
+    },
+    {
+      "date": "2026-11-30",
+      "from": "Script review",
+      "to": "Waiting for voiceover",
+      "version": 1,
+      "note": "Script passed; storyboard approved pending Kimberly's recording"
+    }
+  ]
+}
