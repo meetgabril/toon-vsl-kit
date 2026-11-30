@@ -2,7 +2,7 @@ import math, sys, json
 INK='#221E1B'; SKIN='#EDB48A'; SKIN2='#DE9A70'; BLUSH='#F4977A'
 HAIR='#5E2F20'; HAIR2='#8A4326'; HAIRHI='#B8693A'; HAIRD='#3F1D14'
 CARD='#D9683F'; CARD2='#B9532F'; CARDHI='#E88459'
-TEE='#34302D'; PANTS='#A9C4A3'; PANTS2='#8FAE8A'; SHOE='#FFFDF9'; SOLE='#F2E9DA'
+TEE='#FFFDF9'; PANTS='#A9C4A3'; PANTS2='#8FAE8A'; SHOE='#FFFDF9'; SOLE='#F2E9DA'
 GOLD='#F2A93B'; LILAC='#B7A1E3'; LILAC2='#8F78C9'
 SW=7  # main outline
 
@@ -125,6 +125,7 @@ def head(expr='smile',tilt=0,look=(0,0),brow_dy=0):
     # hair back (behind head and neck)
     g+=path('M236,236 C214,140 290,100 352,100 C424,100 490,140 466,250 C486,320 498,396 486,448 C476,478 440,466 424,424 C410,404 400,380 396,372 L304,372 C300,380 290,404 276,424 C260,466 224,478 214,448 C202,396 214,320 236,236 Z',HAIR)
     g+=path('M262,330 C250,380 252,420 262,452','none',HAIRD,5)+path('M440,330 C452,380 450,420 440,452','none',HAIRD,5)
+    g+=path('M246,330 C226,370 218,420 230,470 C246,490 272,478 276,446 C266,410 268,372 280,340 Z',HAIR)+path('M238,400 C234,432 236,456 243,470','none',HAIRHI,4)
     # ears + earrings
     g+=ell(238,282,13,20,SKIN)+ell(462,282,13,20,SKIN)
     # head
@@ -167,7 +168,7 @@ def body(lean=0):
     g+=path(f'M252,{y} Q244,{y+52} 282,{y+54} L346,{y+54} Q366,{y+52} 364,{y+32} Q350,{y+6} 330,{y+2} Z',SHOE)+path(f'M250,{y+38} L364,{y+38}','none',CARD,6)
     g+=path(f'M462,{y} Q470,{y+52} 432,{y+54} L368,{y+54} Q348,{y+52} 350,{y+32} Q364,{y+6} 388,{y+2} Z',SHOE)+path(f'M464,{y+38} L350,{y+38}','none',CARD,6)
     # tee + yoke (shoulders)
-    g+=path('M268,436 L432,436 L436,780 L264,780 Z',TEE)
+    g+=path('M268,436 L432,436 L434,752 L266,752 Z',TEE)
     g+=path('M296,372 L404,372 L458,452 L242,452 Z',CARD)
     g+=path('M266,738 L434,738 L436,764 L264,764 Z',PANTS2)
     g+=path('M254,444 C232,520 228,660 232,806 L322,806 C316,700 318,560 312,452 Z',CARD)
@@ -176,12 +177,8 @@ def body(lean=0):
     g+=path('M246,520 C242,600 240,700 242,796','none',CARDHI,5)+path('M454,520 C458,600 460,700 458,796','none',CARDHI,5)
     g+=path('M258,664 L298,664 L300,716 L262,716 Z','none',CARD2,5)+path('M442,664 L402,664 L400,716 L438,716 Z','none',CARD2,5)
     g+=path('M316,376 L316,432 Q350,472 384,432 L384,376 Z',SKIN)+path('M318,392 Q350,412 382,392','none',SKIN2,0)
-    g+=path('M322,418 Q350,470 378,418 L388,440 Q350,500 312,440 Z',TEE)
-    g+=path('M322,418 Q350,470 378,418','none',INK,6)
-    g+=path('M328,430 Q350,488 372,430','none',GOLD,3.5)
-    g+=circ(350,492,8,GOLD,INK,3.5)
-    for a in range(0,360,45):
-        r=math.radians(a); g+=path(f'M{350+math.cos(r)*11:.1f},{492+math.sin(r)*11:.1f} L{350+math.cos(r)*17:.1f},{492+math.sin(r)*17:.1f}','none',GOLD,3.5)
+    g+=path('M318,414 Q350,478 382,414 L392,440 Q350,504 308,440 Z',TEE)
+    g+=path('M318,414 Q350,478 382,414','none',INK,6)
     return g
 
 PLATE=lambda cx,cy,r: (f'<g>'+circ(cx,cy,r,'#FFFDF9',INK,SW)+circ(cx,cy,r*.78,'#FFFDF9',INK,3.5)+
@@ -227,7 +224,7 @@ def render(pose='stand',expr=None,ang=None,flip=False,look=None,tilt=None,shadow
     svg+=body()+head(ex,tl,lk)+sL+sR
     if p.get('plate'): svg+=PLATE(350,636,120)
     svg+=hL+hR
-    svg+=lock(tl)+'</g></svg>'
+    svg+='</g></svg>'
     if flip: svg=svg.replace('<g transform="translate(0 6)">','<g transform="translate(700 6) scale(-1 1)">',1)
     return svg
 if __name__=='__main__':
